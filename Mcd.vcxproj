@@ -149,6 +149,7 @@
     <ResourceCompile Include="rsc\Mcd.rc" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="inc\Mcd_include.h" />
     <ClInclude Include="rsc\resource.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

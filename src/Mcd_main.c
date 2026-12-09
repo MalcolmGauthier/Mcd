@@ -1,5 +1,4 @@
-#include <stdio.h>
-#include <Windows.h>
+#include "Mcd_include.h"
 #include "rsc/resource.h"
 
 INT_PTR CALLBACK DlgProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
