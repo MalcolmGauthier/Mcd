@@ -18,6 +18,9 @@
     <ClCompile Include="src\Mcd_main.c">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
+    <ClCompile Include="src\Mcd_stdlib.c">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="rsc\Mcd.rc">
@@ -31,5 +34,16 @@
     <ClInclude Include="inc\Mcd_include.h">
       <Filter>Fichiers d%27en-tête</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Mcd_stdlib.h">
+      <Filter>Fichiers d%27en-tête</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="planned features.md">
+      <Filter>Fichiers de ressources</Filter>
+    </None>
+    <None Include="logic layout.md">
+      <Filter>Fichiers de ressources</Filter>
+    </None>
   </ItemGroup>
 </Project>
