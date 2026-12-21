@@ -117,4 +117,12 @@ weights system to favor either the front half or the back half if a string of
 tracks from the same half starts appearing. Of course, in the settings I could
 have an option to replace this algorithm with true, lame randomness.
 
+## Ripping
+When a user will choose to rip the disc, a new dialog window will pop up letting
+them select which tracks to rip (all are selected by default). The program will
+also check to see if the ffmpeg command is available in the command line, and if
+so, options that are normally greyed out will be available, letting the user rip
+to FLAC, MP3, AAC, AIFF, ALAC, OGG, WMA... with bitrate selection. The user also
+selects the location path of the ripping folder.
+
 [more documentation to come]

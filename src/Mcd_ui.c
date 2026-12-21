@@ -1,12 +1,16 @@
-#include "Mcd_ui_main.h"
+#include "Mcd_ui.h"
 
 extern UINT MCD_WIN_MESSAGE_SHOW;
 
-INT_PTR CALLBACK Mcd_UI_main(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
+Mcd_CommandQueue Mcd_ui_queue = { 0 };
+HWND Mcd_ui_window = NULL;
+
+INT_PTR CALLBACK Mcd_ui_main(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
 {
     switch (msg)
     {
         case WM_INITDIALOG:
+            Mcd_ui_window = hwnd;
             return TRUE;
 
         case WM_COMMAND:

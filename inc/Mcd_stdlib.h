@@ -1,7 +1,5 @@
 #pragma once
 
-#include <limits.h>
-
 #include "Mcd_include.h"
 
 static inline void* Mcd_malloc(size_t size)

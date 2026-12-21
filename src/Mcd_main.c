@@ -1,11 +1,13 @@
 #include "Mcd_include.h"
 
-#include "Mcd_ui_main.h"
+#include "Mcd_ui.h"
+#include "Mcd_logic.h"
+#include "Mcd_io.h"
 #include "rsc/resource.h"
 
 UINT MCD_WIN_MESSAGE_SHOW = 0;
 
-int Mcd_main(HINSTANCE instance)
+static int Mcd_main(HINSTANCE instance)
 {
     INT_PTR result;
 
@@ -21,7 +23,9 @@ int Mcd_main(HINSTANCE instance)
         return -1;
     }
 
-    result = DialogBoxParamW(instance, MAKEINTRESOURCE(ID_DIALOG), NULL, Mcd_UI_main, 0L);
+    HANDLE logic_thread = CreateThread(NULL, 0, Mcd_logic_main, NULL, 0, NULL);
+    HANDLE io_thread = CreateThread(NULL, 0, Mcd_io_main, NULL, 0, NULL);
+    result = DialogBoxParamW(instance, MAKEINTRESOURCE(ID_DIALOG), NULL, Mcd_ui_main, 0L);
 
     return (int)result;
 }
